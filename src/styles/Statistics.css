@@ -1,0 +1,19 @@
+.statistics{
+    display:flex;
+    justify-self: space-around;
+    align-items: center;
+    padding:50px,20px;
+    background-color: #111;
+    color:white;
+    text-align: center;
+}
+.stat-item h1{
+    font-size: 45;
+    color:orange;
+}
+
+.stat-item h1{
+    font-size: 45;
+    color:orange;
+}
+

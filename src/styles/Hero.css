@@ -1,0 +1,30 @@
+.Hero{
+    text-align: center;
+    padding:100px 20px;
+    background-color:#f5f7fa; 
+}
+
+.Hero{
+    font-size: 48px;
+    color:#111827;
+
+}
+
+.Hero-button{
+background-color: #2563eb;
+color:white;
+padding:14px,28px;
+border-radius: 5px;
+}
+
+.Hero-button:hover{
+    background-color: red;
+}
+
+.Hero-button2:hover{
+    background-color: red;
+}
+
+h1 span{
+    color:orange;
+}
